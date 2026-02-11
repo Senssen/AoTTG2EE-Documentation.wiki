@@ -1,8 +1,6 @@
 # Logistician
 <img width="637" height="375" alt="image" src="https://github.com/user-attachments/assets/4f4dc029-31d4-48fe-aa20-d5f9a70bac21" />
 
-## Overview
-
 The **Logistician** role replaces the old Supplier role in the mod. It expands on the original concept by adding more functionality while removing frustrating mechanics, such as heavy gravity.
 
 ## How to Use
