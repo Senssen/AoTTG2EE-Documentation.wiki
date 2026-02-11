@@ -20,6 +20,9 @@ Selecting one of these options will drop the chosen supply item in front of the 
 
 Each spawned item reduces the corresponding counter shown in the Logistician’s inventory HUD. Once the inventory is depleted, the Logistician cannot spawn additional supplies until they refill at a **refill station**.
 
+## Max Inventory
+The Master Client is able to set the maximum inventory in the settings tab in the Expedition Menu. They can do this by writing an integer and setting the maximum supply count. They can also override all the inventories immediately by using Update Inventory.
+
 ## Restraining Weapon
 
 The Logistician also plays a key role in using the **Restraining Weapon**. They are the **only role** capable of activating a placed restraining weapon, using the interact keybind.
