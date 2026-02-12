@@ -10,3 +10,4 @@
 - [Prefab Spawning](Prefab-Spawning)
 ### Misc
 - [Dynamic Weather](Dynamic-Weather)
+- [Restraining Weapon (STRD)](Restraining-Weapon)
