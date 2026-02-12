@@ -1,4 +1,4 @@
-## [Introduction](AoTTG2EE‐Documentation)
+## [Introduction](Home)
 ### Roles 
 - [Cannoneer Role](Cannoneer-Role)
 - [Logistician Role](Logistician-Role)
