@@ -1,3 +1,5 @@
+<img width="637" height="375" alt="image" src="https://github.com/user-attachments/assets/c413846f-a9a7-4e13-854f-4a6984f70755" />
+
 The **Craftsman** role replaces the old Builder role in the mod. It expands on the original concept by adding more functionality while removing frustrating mechanics, such as its placement mechanic.
 
 ## How to Use
