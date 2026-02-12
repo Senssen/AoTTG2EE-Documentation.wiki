@@ -1,6 +1,6 @@
 <img width="637" height="375" alt="afbeelding" src="https://github.com/user-attachments/assets/187cd3f2-688b-4cd2-a163-67e2092b1039" />
 
-Cloaks are primarily a cosmetic feature that enhances immersion in the Expedition gamemode, but they also provide functionality through an anonymous mechanic. Because of this, cloaks are not available in the character editor.
+Cloaks are primarily a cosmetic feature that enhances immersion in the Expedition gamemode, but they also provide functionality through an anonymity mechanic. Because of this, cloaks are not available in the character editor.
 
 ## How To Enable
 Cloaks can be enabled in the Skins tab. Players can also customize their cloak using Imgur skins. Once enabled, the cloak immediately appears on your character. It is fully rigged and will follow your character’s movements naturally.
@@ -14,7 +14,7 @@ Cloaks include a hood that can be toggled using the Hood Toggle keybind found un
 <img width="472" height="277" alt="afbeelding" src="https://github.com/user-attachments/assets/6f8e0280-305c-4e50-97dc-75740321fb78" />
  
 ## Anonymous Mode
-In the Misc tab under Game Settings, players can enable Anonymous Cloaks. When this setting is active and your hood is up, your in-game name will be hidden.
+In the Misc tab under Game Settings, the Master Client can enable Anonymous Cloaks. When this setting is active and your hood is up, your in-game name will be hidden.
 
 Additionally:
 
