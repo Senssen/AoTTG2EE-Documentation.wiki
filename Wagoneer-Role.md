@@ -13,7 +13,7 @@ This menu holds all the commands a wagoneer had access to in tic's expedition mo
 <img width="472" height="277" alt="image" src="https://github.com/user-attachments/assets/67b47f30-69d6-4e91-8cc7-5a3762e21e90" />
 
 The options are self explanatory. Note that the attach option will change into detach when a wagon is mounted.
-To mount a a wagon, position your horse close to the harness at the front of the wagon.
+To mount a wagon, position your horse close to the harness at the front of the wagon.
 
 ## Wagon Destruction
 Please note that titans will destroy wagons if they merely come in contact with them. Be extra aware of stalkers, as they have a higher chance to pick wagoneers as their target.
