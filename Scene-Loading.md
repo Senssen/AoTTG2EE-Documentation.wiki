@@ -5,6 +5,7 @@ When a scene is imported, they can be accessed in the map editor and on lobby cr
 
 ### Scene in Map Editor
 To open a scene in the map editor, just open the map editor and refer to the top right of the tool bar. A input field is provided. Once you input the name of your scene there and load it, it will appear on the map. If this doesn't happen, the scene either does not exist or the name is wrongly inputed.
+
 <img width="472" height="277" alt="afbeelding" src="https://github.com/user-attachments/assets/f82c1db5-cdf5-4a11-b0ad-1aae25a58520" />
 
 ### Scene in Game
