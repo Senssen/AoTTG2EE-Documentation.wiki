@@ -16,6 +16,9 @@ Using the **Logistician Supply** keybind (found under *Human keybinds*), you can
 * The **left icon (blade)** spawns blade supplies.
 * The **right icon (gas)** spawns gas supplies.
 
+<img width="472" height="277" alt="image" src="https://github.com/user-attachments/assets/83117769-a59a-4154-96fc-7a3af1e5cde4" />
+
+
 Selecting one of these options will drop the chosen supply item in front of the Logistician. Any player who picks it up — including the Logistician — will have their blades or gas refilled.
 
 Each spawned item reduces the corresponding counter shown in the Logistician’s inventory HUD. Once the inventory is depleted, the Logistician cannot spawn additional supplies until they refill at a **refill station**.
