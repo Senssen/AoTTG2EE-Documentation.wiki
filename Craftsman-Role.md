@@ -37,7 +37,6 @@ Snap points are positioned logically. If an object refuses to snap, it likely do
 
 When an object preview is snapped, you can rotate it in preset directions using the **Rotate Object** keybind.
 
----
 
 ## Restraining Weapon & Special Objects
 
@@ -50,5 +49,18 @@ Many of these special objects require a **build time**. During construction:
 
 The build process can be interrupted by pressing **Jump**, but doing so will reset the build progress.
 
+
+## Export & Import
+Built placeables on a map can be exported and imported so they can be carried over by hosts. To export you can use:
+
+/exportcraftsman [filename] [worldOrigin]
+
+The world origin being a bool that decides whether the object uses a centralized average origin or the origin is set to 0 0 0. You would use this if you want to conveniently spawn the objects where they were built back into the map.
+
+To import you can use:
+
+/importcraftsman [filename] [pos x,y,z] [rotation x,y,z]
+
+You can of course leave these empty to default to 0,0,0. Scale has not been provided as placeables can't be scaled.
 
 
