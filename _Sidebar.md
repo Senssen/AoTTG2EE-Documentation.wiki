@@ -9,6 +9,7 @@
 - [Dynamic Weather](Dynamic-Weather)
 - [Restraining Weapon (STRD)](Restraining-Weapon)
 - [Cloaks](Cloaks)
+- [Graphic Settings](Graphics)
 ### Scenes & Prefabs
 - [Scene Loading](Scene-Loading)
 - [Prefab Spawning](Prefab-Spawning)
