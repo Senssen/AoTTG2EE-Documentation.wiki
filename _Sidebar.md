@@ -8,6 +8,7 @@
 ### Scenes & Prefabs
 - [Scene Loading](Scene-Loading)
 - [Prefab Spawning](Prefab-Spawning)
-### Misc
+### Functional
 - [Dynamic Weather](Dynamic-Weather)
 - [Restraining Weapon (STRD)](Restraining-Weapon)
+- [Cloaks](Cloaks)
