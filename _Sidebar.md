@@ -10,6 +10,7 @@
 - [Restraining Weapon (STRD)](Restraining-Weapon)
 - [Cloaks](Cloaks)
 - [Graphic Settings](Graphics)
+- [Macros](Macros)
 ### Scenes & Prefabs
 - [Scene Loading](Scene-Loading)
 - [Prefab Spawning](Prefab-Spawning)
