@@ -14,4 +14,4 @@
 - [Scene Loading](Scene-Loading)
 - [Prefab Spawning](Prefab-Spawning)
 ### Asset Sharing
-- [Addressables](Addressables)
+- [Asset Bundles](Addressables)
