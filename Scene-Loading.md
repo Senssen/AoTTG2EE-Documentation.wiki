@@ -4,13 +4,14 @@
 When a scene is imported, they can be accessed in the map editor and on lobby creation when using a custom map script. You can use scenes to import high detail maps created in the Unity Editor, which allows for greater freedom in the map creation progress. For information on how to import a scene, see Addressables.
 
 ## Scene in Map Editor
-To open a scene in the map editor, just open the map editor and refer to the top right of the tool bar. A input field is provided. Once you input the name of your scene there and load it, it will appear on the map. If this doesn't happen, the scene either does not exist or the name is wrongly inputed.
+To open a scene in the map editor, just open the map editor and go to Options. A Custom Scenes tab is provided. Any scenes loaded through asset bundles or existing in the project will be accessible here, just add one and it should appear in the editor.
 
-<img width="472" height="277" alt="afbeelding" src="https://github.com/user-attachments/assets/f82c1db5-cdf5-4a11-b0ad-1aae25a58520" />
+<img width="472" height="277" alt="image" src="https://github.com/user-attachments/assets/20abb415-0269-4bb2-9e9e-5fe063b94af9" />
+
+<img width="472" height="277" alt="image" src="https://github.com/user-attachments/assets/5813beeb-996c-49c2-937d-e0f0b209e408" />
+
 
 ## Scene in Game
-After placing down your player and titan spawns, refill stations, etc. You are able to load this scene into the game. Do this by going to lobby creation and selecting your custom map script. After doing so, another input field will show up, in which you can once again put in the scene name. Now when you start the room, the scene should load additively into the main scene.
-
-<img width="472" height="277" alt="afbeelding" src="https://github.com/user-attachments/assets/547391e9-74f8-43b1-b34e-f21c7b52dd75" />
+Once you've loaded a scene in the map editor, it becomes part of the map script and will load automatically upon selecting this map script on room creation.
 
 Feel free to use presets, they save all of this.
