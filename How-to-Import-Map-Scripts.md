@@ -23,6 +23,10 @@ This is where all your .txt map scripts will be contained. Select the map you wi
 
 [FallOfShiganshina.txt](https://github.com/user-attachments/files/25395861/FallOfShiganshina.txt)
 
+[ForestOfGiantTrees.txt](https://github.com/user-attachments/files/25395880/ForestOfGiantTrees.txt)
+
+[TrainingMap.txt](https://github.com/user-attachments/files/25395883/TrainingMap.txt)
+
 
 
 
