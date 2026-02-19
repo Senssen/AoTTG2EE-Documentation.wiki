@@ -1,4 +1,4 @@
-# [Introduction](Home)
+## [Introduction](Home)
 # Mod Features
 ### Roles 
 - [Craftsman Role](Craftsman-Role)
