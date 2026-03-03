@@ -12,6 +12,7 @@
 - [Cloaks](Cloaks)
 - [Graphic Settings](Graphics)
 - [Macros](Macros)
+- [Thunderspears](Improved-Thunderspears)
 ### Scenes & Prefabs
 - [Scene Loading](Scene-Loading)
 - [Prefab Spawning](Prefab-Spawning)
