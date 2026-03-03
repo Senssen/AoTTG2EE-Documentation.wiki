@@ -3,7 +3,7 @@
 The thunderspears have been altered to have a more intuitive crit system.
 
 ## What Are Crits?
-Critical explosions are explosions you make happen during a 0.3s crit window. These explosions do not deal more damage, but rather makes the explosion larger and ignores the thunderspear's angle. Effectively this allows you to kill titans from even the front of their head.
+Critical explosions are explosions you make happen during a 0.3s crit window. These explosions do not deal more damage, but rather makes the explosion larger and ignore the thunderspear's angle. Effectively this allows you to kill titans from even the front of their head.
 
 ## How to Use
 Thunderspears have two states when landing on a titan. The embedded state, which makes a gray icon appear at your cursor, and the crit window state, which flashes that icon blue and also plays a crit sound.
