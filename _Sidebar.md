@@ -23,3 +23,4 @@
 - [General CL](General-EE-CL)
 - [Craftsman Cannons](Craftsman-Cannons)
 - [Wagoneer Supply Stations](Wagoneer-Supply-Stations)
+- [EE Titan Modifiers](EE-Titans)
