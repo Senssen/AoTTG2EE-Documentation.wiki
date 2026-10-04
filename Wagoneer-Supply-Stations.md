@@ -2,75 +2,61 @@ CL exposure to the Supply Stations on Expedition Extension's Physics Wagon
 
 ```csharp
 using System;
-using System.Collections.Generic;
-using Photon.Pun;
-using UnityEngine;
 
 namespace CustomLogic
 {
     /// <summary>
-    /// Functions related to Expedition Extension.
+    /// Represents a single EE supply station.
     /// </summary>
-    [CLType(Name = "Expedition", Abstract = true, Static = true)]
-    partial class CustomLogicExpeditionBuiltin : BuiltinClassInstance
+    [CLType(Name = "EESupplyStation", Abstract = true)]
+    partial class CustomLogicEESupplyStation : BuiltinClassInstance
     {
-        [CLConstructor]
-        public CustomLogicExpeditionBuiltin(){}
+        private readonly SupplyStation supplyStation;
 
-        /// <summary>
-        /// Gets a list of all EE supply stations in the scene (wagons and logisticians.)
-        /// </summary>
-        [CLMethod(Static = true, ReturnTypeArguments = new[] { "EESupplyStation" })]
-        public CustomLogicListBuiltin GetSupplyStations()
+        public CustomLogicEESupplyStation(SupplyStation supplyStation)
         {
-            var list = new CustomLogicListBuiltin();
-            foreach (var supplyStation in GameObject.FindObjectsByType<SupplyStation>(FindObjectsSortMode.None))
-            {
-                list.Add(new CustomLogicEESupplyStation(supplyStation));
-            }
-            return list;
+            this.supplyStation = supplyStation;
         }
 
         /// <summary>
-        /// Gets a list of all EE cannons in the scene.
+        /// The type of the supply station, either "Wagon" or "Solo".
         /// </summary>
-        [CLMethod(Static = true, ReturnTypeArguments = new[] { "EECannon" })]
-        public CustomLogicListBuiltin GetCannons()
+        [CLProperty(Enum = new Type[] { typeof(CustomLogicEESupplyStationTypeEnum) })]
+        public string Type => supplyStation.SupplyStationType.ToString();
+
+        /// <summary>
+        /// Reading this returns the number of refills currently left (-1 means infinite). Setting
+        /// it configures the station's max refills and resets the current count to that value.
+        /// Setting this and SharedRefills separately, back-to-back, isn't atomic -- use
+        /// SetRefillConfig instead if you need to change both at once.
+        /// </summary>
+        [CLProperty]
+        public int RefillsLeft
         {
-            var list = new CustomLogicListBuiltin();
-
-            foreach (var cannon in GameObject.FindObjectsByType<CannoneerCannon>(FindObjectsSortMode.None))
-            {
-                list.Add(new CustomLogicEECannon(cannon));
-            }
-
-            return list;
+            get => supplyStation.RefillsLeft;
+            set => supplyStation.SetRefillConfig(value, supplyStation.SharedRefills);
         }
 
         /// <summary>
-        /// Toggles an expedition role for a player
+        /// Whether RefillsLeft is a single count shared by every player using this station, or
+        /// tracked separately per player. Defaults to the host's "Shared Wagon Refills" setting,
+        /// but can be overridden per-station here. See RefillsLeft's note on setting both at once.
         /// </summary>
-        /// <param name="player">The player to set the role for</param>
-        /// <param name="role">The role to set</param>
-        [CLMethod(Static = true)]
-        public void SetRole(CustomLogicPlayerBuiltin player, string role)
+        [CLProperty]
+        public bool SharedRefills
         {
-            if (!PhotonNetwork.IsMasterClient) return;
-            if (!Enum.TryParse(typeof(ExpeditionRole), role, out object result)) return;
-            ExpeditionUiManager.Instance.GiveRole(player.Player, (ExpeditionRole)result);
+            get => supplyStation.SharedRefills;
+            set => supplyStation.SetRefillConfig(supplyStation.MaxRefills, value);
         }
 
         /// <summary>
-        /// Checks if a player has an expedition role
+        /// Sets the station's max refills and shared/per-player mode together in one call. Prefer
+        /// this over setting RefillsLeft and SharedRefills separately when changing both.
         /// </summary>
-        /// <param name="player">The player to check</param>
-        /// <param name="role">The role to check for</param>
-        [CLMethod(Static = true)]
-        public bool HasRole(CustomLogicPlayerBuiltin player, string role)
+        [CLMethod]
+        public void SetRefillConfig(int maxRefills, bool shared)
         {
-            if (!Enum.TryParse(typeof(ExpeditionRole), role, out object result)) return false;
-            return player.Player.CustomProperties.ContainsKey(ExpeditionUiManager.RoleName((ExpeditionRole)result));
+            supplyStation.SetRefillConfig(maxRefills, shared);
         }
-
     }
 }
