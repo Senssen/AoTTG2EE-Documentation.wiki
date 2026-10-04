@@ -20,5 +20,6 @@
 - [Asset Bundles](Asset-Bundles)
 - [Importing Map Scripts](Importing-Map-Scripts)
 # Custom Logic
-- [Wagoneer Supply Stations](Wagoneer-Supply-Stations)
 - [General CL](General-EE-CL)
+- [Craftsman Cannons](Craftsman-Cannons)
+- [Wagoneer Supply Stations](Wagoneer-Supply-Stations)
