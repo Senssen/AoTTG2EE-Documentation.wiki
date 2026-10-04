@@ -1,4 +1,4 @@
-CL exposure to the Roles on Expedition Extension
+CL exposure to some general features in Expedition Extension
 ```csharp
 using System;
 using System.Collections.Generic;
@@ -29,7 +29,23 @@ namespace CustomLogic
             }
             return list;
         }
-        
+
+        /// <summary>
+        /// Gets a list of all EE cannons in the scene.
+        /// </summary>
+        [CLMethod(Static = true, ReturnTypeArguments = new[] { "EECannon" })]
+        public CustomLogicListBuiltin GetCannons()
+        {
+            var list = new CustomLogicListBuiltin();
+
+            foreach (var cannon in GameObject.FindObjectsByType<CannoneerCannon>(FindObjectsSortMode.None))
+            {
+                list.Add(new CustomLogicEECannon(cannon));
+            }
+
+            return list;
+        }
+
         /// <summary>
         /// Toggles an expedition role for a player
         /// </summary>
@@ -51,7 +67,6 @@ namespace CustomLogic
         [CLMethod(Static = true)]
         public bool HasRole(CustomLogicPlayerBuiltin player, string role)
         {
-            if (!PhotonNetwork.IsMasterClient) return false;
             if (!Enum.TryParse(typeof(ExpeditionRole), role, out object result)) return false;
             return player.Player.CustomProperties.ContainsKey(ExpeditionUiManager.RoleName((ExpeditionRole)result));
         }
