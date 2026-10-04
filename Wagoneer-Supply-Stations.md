@@ -60,3 +60,23 @@ namespace CustomLogic
         }
     }
 }
+```
+```csharp
+namespace CustomLogic
+{
+    [CLType(Name = "EESupplyStationTypeEnum", Static = true, Abstract = true)]
+    partial class CustomLogicEESupplyStationTypeEnum : BuiltinClassInstance
+    {
+        [CLConstructor]
+        public CustomLogicEESupplyStationTypeEnum() { }
+
+        private static readonly string SoloValue = SupplyStationType.Solo.ToString();
+        private static readonly string WagonValue = SupplyStationType.Wagon.ToString();
+
+        [CLProperty]
+        public string Solo => SoloValue;
+
+        [CLProperty]
+        public string Wagon => WagonValue;
+    }
+}
