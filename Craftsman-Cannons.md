@@ -30,11 +30,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetAmmoRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetAmmoRPC), RpcTarget.AllBuffered, value);
             }
         }
 
@@ -51,11 +47,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetAmmoAmountRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetAmmoAmountRPC), RpcTarget.AllBuffered, value);
             }
         }
 
@@ -77,11 +69,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetLineRendererRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetLineRendererRPC), RpcTarget.AllBuffered, value);
             }
         }
 
@@ -98,11 +86,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetLineRendererOverrideRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetLineRendererOverrideRPC), RpcTarget.AllBuffered, value);
             }
         }
 
@@ -118,11 +102,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetLineRendererOverrideValueRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetLineRendererOverrideValueRPC), RpcTarget.AllBuffered, value);
             }
         }
 
@@ -135,10 +115,7 @@ namespace CustomLogic
             if (!PhotonNetwork.IsMasterClient)
                 return;
 
-            cannon.photonView.RPC(
-                nameof(CannoneerCannon.RefreshAmmoRPC),
-                RpcTarget.AllBuffered
-            );
+            cannon.photonView.RPC(nameof(CannoneerCannon.RefreshAmmoRPC), RpcTarget.AllBuffered);
         }
 
         /// <summary>
@@ -153,11 +130,7 @@ namespace CustomLogic
                 if (!PhotonNetwork.IsMasterClient)
                     return;
 
-                cannon.photonView.RPC(
-                    nameof(CannoneerCannon.SetCustomDamageRPC),
-                    RpcTarget.AllBuffered,
-                    value
-                );
+                cannon.photonView.RPC(nameof(CannoneerCannon.SetCustomDamageRPC), RpcTarget.AllBuffered, value);
             }
         }
 
