@@ -9,7 +9,7 @@ The script to generate asset bundles can be found in this repository in **Assets
 
 https://github.com/Senssen/Aottg2EE-AssetBundles
 
-You may also use this repository as an example for this short tutorial. The script works in any other repository though, whether you use your own or base game's. Keep in mind this game uses Unity 2023.1.22f1 and you should use this for whatever repository you use as well. You can add the provided repository to Unity Hub using Add Project from Disk after setting up your folder. Keep in mind that you should also put the script into **Assets > Editor** no matter what repository you're using.
+You may also use this repository as an example for this short tutorial. The script works in any other repository though, whether you use your own or base game's. Keep in mind this game uses Unity 6000.3.23f1 and you should use this for whatever repository you use as well. You can add the provided repository to Unity Hub using Add Project from Disk after setting up your folder. Keep in mind that you should also put the script into **Assets > Editor** no matter what repository you're using.
 
 <img width="445" height="335" alt="image" src="https://github.com/user-attachments/assets/c6f3e332-b2c4-4ea0-8d7b-454f1402873b" />
 
