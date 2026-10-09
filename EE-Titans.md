@@ -73,3 +73,24 @@ Exposure to some EE Titan settings
             get => Titan.hardenedNape.activeSelf;
             set => Titan.SetHardenedNape(value);
         }
+/// <summary>
+        /// Sets the titan's intelligence. Titans with intelligence enabled with try to predict approach trajectories and try to intercept them.
+        /// </summary>
+
+        [CLProperty]
+        public bool Intelligent
+        {
+            get => Titan.isIntelligent;
+            set => Titan.SetIntelligent(value);
+        }
+
+        /// <summary>
+        /// Sets the titan's grab eat speed. 0 is slow, 1 is normal, 2 is fast. Setting this changes the grab eat speed for all clients.
+        /// </summary>
+
+        [CLProperty]
+        public int EatSpeed
+        {
+            get => Titan.GrabEatSpeed;
+            set => Titan.SetGrabEatSpeed(value);
+        }
