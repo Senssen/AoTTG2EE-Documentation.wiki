@@ -13,8 +13,7 @@
 - [Graphic Settings](Graphics)
 - [Macros](Macros)
 - [Thunderspears](Improved-Thunderspears)
-### Scenes & Prefabs
-- [Scene Loading](Scene-Loading)
+### Prefabs
 - [Prefab Spawning](Prefab-Spawning)
 ### Asset Sharing
 - [Asset Bundles](Asset-Bundles)
