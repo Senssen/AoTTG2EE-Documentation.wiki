@@ -23,3 +23,4 @@
 - [Craftsman Cannons](Craftsman-Cannons)
 - [Wagoneer Supply Stations](Wagoneer-Supply-Stations)
 - [EE Titan Modifiers](EE-Titans)
+- [EE Human Modifiers](EE-Humans)
